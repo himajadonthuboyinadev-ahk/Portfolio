@@ -20,6 +20,18 @@ body {
     background-position: center;
     background-repeat: no-repeat;
     background-attachment: fixed;
+    /*welcome page*/
+    #welcome {
+        height: 200vh;
+        width: 100%;
+        padding: 22px 55px;
+        font-size: 20px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        min-height: 20cm;
+       
+    }
 
 /* HEADER */
 
@@ -205,18 +217,28 @@ body:not(:has(.section:target)) #home {
 .dot {
     width: 9px;
     height: 9px;
+    display: inline-block;
 
     background: #00ff88;
     border-radius: 50%;
 
+    box-shadow: 0 0 10px #00ff88;
+    border-radius: 50%;
     box-shadow: 0 0 10px #00ff88;
 
     animation: blink 1.5s infinite;
 }
 
 @keyframes blink {
-    50% {
-        opacity: 0.3;
+    0%,100%{
+        opacity: 1;
+        transform: scale(1);
+        box-shadow: 0 0 10px #00ff88;
+    }
+    50%{
+        opacity: 0.2;
+        transform: scale(0.7);
+        box-shadow: 0 0 5px #00ff88;
     }
 }
 
@@ -447,4 +469,5 @@ body:not(:has(.section:target)) #home {
     body {
         background-attachment: scroll;
     }
+}
 }
